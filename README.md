@@ -16,3 +16,6 @@ Lernpakete tragen `type: "vocabulary"` oder `type: "learning"`, `subject`, `titl
 
 ## Inhalt und Grenzen
 Englisch: Unit 2, uncle bis water, 55 Einträge. Die Sammelbilder sind SVG-Piktogramme mit Emojis, keine individuellen KI-Illustrationen. S-Bahn (186), U-Bahn (210), Fußball (101), Hauptstädte (134). Bahnfragen orientieren sich am HVV-Netzplan vom Juni 2026; nicht jede Bonusfrage wurde einzeln verifiziert. Kein geräteübergreifender Spielstand.
+
+## World Collection
+60 sammelbare Karten in fünf Kategorien (je 12): Züge, Hamburger S-Bahn- und U-Bahn-Stationen, Fußballstars und Städte. Jede richtige Lernantwort zieht eine noch fehlende Karte; Kategorien werden ausgeglichen. Der alte Vokabelfortschritt bleibt erhalten und wird bei der ersten Nutzung auf die neue Sammlung angerechnet. Vokabelbilder bleiben als Lernfortschritt sichtbar. `data/world-cards.js` enthält die erweiterbaren Kartendaten, `world-cards.js` die handgezeichneten SVG-Stilmotive. Motive sind stilisiert, keine Fotos, keine exakten Fahrzeug- oder Stationsansichten und keine Spielerporträts. Kartenrarität ist rein gestalterisch; keine Käufe, keine Zufallsbelohnungen mit Geld.
