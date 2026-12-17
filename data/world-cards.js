@@ -598,5 +598,125 @@ window.WORLD_CARDS = [
     "art": "plymouth",
     "detail": "",
     "rarity": "legend"
+  },
+  {
+    "id": "world-061",
+    "category": "country",
+    "name": "Deutschland",
+    "subtitle": "Hauptstadt: Berlin",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-062",
+    "category": "country",
+    "name": "Frankreich",
+    "subtitle": "Hauptstadt: Paris",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-063",
+    "category": "country",
+    "name": "Vereinigtes Königreich",
+    "subtitle": "Hauptstadt: London",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-064",
+    "category": "country",
+    "name": "Italien",
+    "subtitle": "Hauptstadt: Rom",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-065",
+    "category": "country",
+    "name": "Japan",
+    "subtitle": "Hauptstadt: Tokio",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-066",
+    "category": "country",
+    "name": "USA",
+    "subtitle": "Hauptstadt: Washington, D.C.",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-067",
+    "category": "country",
+    "name": "Australien",
+    "subtitle": "Hauptstadt: Canberra",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-068",
+    "category": "country",
+    "name": "Ägypten",
+    "subtitle": "Hauptstadt: Kairo",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-069",
+    "category": "country",
+    "name": "Brasilien",
+    "subtitle": "Hauptstadt: Brasília",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-070",
+    "category": "country",
+    "name": "Niederlande",
+    "subtitle": "Hauptstadt: Amsterdam",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "classic"
+  },
+  {
+    "id": "world-071",
+    "category": "country",
+    "name": "Spanien",
+    "subtitle": "Hauptstadt: Madrid",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "rare"
+  },
+  {
+    "id": "world-072",
+    "category": "country",
+    "name": "Portugal",
+    "subtitle": "Hauptstadt: Lissabon",
+    "color": "#4ba9b0",
+    "art": "flag",
+    "detail": "",
+    "rarity": "rare"
   }
 ];
